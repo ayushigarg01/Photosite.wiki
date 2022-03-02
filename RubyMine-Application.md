@@ -4,7 +4,11 @@
 ![Screenshot (10)](https://user-images.githubusercontent.com/91152845/156308637-3cb431bc-1e02-49d2-8cef-c7da48bf60bd.png)
 
 When click on the links, each link opens up a photopage associated with it.
-In order to create this application-
+Something like this -
+
+![Screenshot (11)](https://user-images.githubusercontent.com/91152845/156310092-1983bdbb-c6fc-4744-b240-dec67448fc54.png)
+
+**In order to create this application-**
 1. Create a RubyMine Project
 2. Create models (3 models in this project)
 3. Migrate the data
