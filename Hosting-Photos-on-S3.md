@@ -1,4 +1,4 @@
-Step 1 - Create Bucket
+**Step 1 - Create Bucket**
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/91152845/156316625-82e304ae-2ec6-49a1-be75-7f881c704c67.png)
 
@@ -11,7 +11,7 @@ Step - 2 **Select the bucket and click on uploads and then click on add files an
 
 ![Screenshot (39)](https://user-images.githubusercontent.com/91152845/156317083-53bec18b-d61a-4f40-8295-78e8504f20a0.png)
 
-Step 3 - Change permissions - 
+**Step 3 - Change permissions - **
 
 ![Screenshot (40)](https://user-images.githubusercontent.com/91152845/156317238-9b3f5c94-5b89-431f-8e01-251eb9b03ddd.png)
 
