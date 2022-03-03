@@ -7,7 +7,7 @@ https://youtu.be/ppE03qGO6kk
 **URL showing Deploying photosite as a docker container:**
 https://github.com/ayushigarg01/Photosite/wiki/Deploying-RubyMine-application-on-docker-container
 
-**YouTube Link for that : **
+**YouTube Link for that :**
 https://youtu.be/kmHRO-mHrbw
 
 **Screenshots of Photosite Application EC2:**
